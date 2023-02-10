@@ -19,6 +19,6 @@ registerSakamataCaptcha(elementId, endpoint, formNameS = 'scaptchasd', seed = nu
 引数:
 - elementId: CAPTCHAを表示するimg要素のidを指定します (required)
 - endpoint: SakamataCAPTCHAのサーバを指定します (required)
- - 例: `https://captcha.example.com/`, `/`
+  - 例: `https://captcha.example.com/`, `/`
 - formNameS: Formで送信されるseedの名前を指定します (default: `scaptchasd`)
 - seed: 画像生成シードを設定します。指定されていない場合、ランダムに生成します。
